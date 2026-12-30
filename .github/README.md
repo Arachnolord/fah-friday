@@ -58,6 +58,10 @@ Diktat mit lokalem Whisper – Friday tippt, was du sagst, Fachbegriffe und Name
 
 <img src="screenshots/4-diktat.png" alt="Einstellungen: Diktat mit Whisper" width="520">
 
+Ist Friday ausgeblendet, zeigt beim Diktieren per gehaltener Taste eine Pille unten in der Mitte, was du sagst:
+
+<img src="screenshots/24-diktat-pille.png" alt="Pille mit dem gerade diktierten Satz" width="520">
+
 Routinen zum Zusammenklicken – ein Befehlswort, und Friday arbeitet die Schritte der Reihe nach ab:
 
 <img src="screenshots/5-routinen.png" alt="Einstellungen: Routinen-Bausatz mit „Start“ und „Feierabend“" width="520">
