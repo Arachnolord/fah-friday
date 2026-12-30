@@ -66,6 +66,11 @@ Routinen zum Zusammenklicken – ein Befehlswort, und Friday arbeitet die Schrit
 
 <img src="screenshots/5-routinen.png" alt="Einstellungen: Routinen-Bausatz mit „Start“ und „Feierabend“" width="520">
 
+Zweimal klatschen startet eigene Schritte, je nachdem, ob der Mac gesperrt oder offen ist. Entsperrt wird nur, wenn dein
+Schlüsselgerät (z. B. dein iPhone) in der Nähe ist:
+
+<img src="screenshots/25-klatschen.png" alt="Einstellungen: Karte „Klatschen“ mit den Schritten für gesperrt und offen" width="520">
+
 Friday sieht dich über die Kamera – sie winkt zurück, erwidert Zwinkern und Grimassen, erschrickt bei „Buh!“ und fragt
 nach, wenn du sie lange keines Blickes würdigst. Alles bleibt auf dem Mac, kein Bild wird gespeichert:
 
