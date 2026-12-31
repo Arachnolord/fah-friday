@@ -97,7 +97,7 @@ Die ersten Schritte stehen auch in der **LIESMICH.txt** im ZIP.
   Das Modell (large-v3-turbo, 574 MB) lädt Friday beim ersten Auswählen selbst und prüft es per Prüfsumme.
 - **Routinen:** Unter Einstellungen → Routinen & Ruhezeit baust du dir Abläufe aus Bausteinen – z. B. „Hey Friday, Start“
   = Mac entsperren, Licht an, Browser öffnen, Playlist abspielen; „Hey Friday, Feierabend“ = Musik aus, Licht aus,
-  Bildschirm sperren. Dazu Erinnerungen, Zeitpläne und eine Ruhezeit.
+  Bildschirm sperren. Auch Ton und Bildschirm lassen sich aus- und einschalten. Dazu Erinnerungen, Zeitpläne und eine Ruhezeit.
 - **Gedächtnis und Recherche:** „Merk dir …“ behält Friday dauerhaft; längere Fragen recherchiert sie im Hintergrund.
 - **Standard-Apps:** Welche App Friday für Musik (YouTube Music, Spotify, Apple Music), Browser, Mail, Kalender, Notizen,
   Nachrichten und Terminal nimmt, legst du unter Einstellungen → Standard-Apps fest.
